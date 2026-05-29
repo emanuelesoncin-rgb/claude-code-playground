@@ -2,7 +2,7 @@
 
 Este repositorio es un espacio de pruebas para explorar Claude Code.
 
-## Caracteristicas
+## Características
 
 - Automatización de tareas con IA
 - Integración con GitHub

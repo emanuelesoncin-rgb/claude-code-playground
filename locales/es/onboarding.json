@@ -1,0 +1,76 @@
+{
+  "skip": "Saltar",
+  "step_counter": "Paso {{current}} de {{total}}",
+  "slides": {
+    "welcome": {
+      "title": "Bienvenido a SeguroSmart",
+      "body":  "Todos tus seguros, documentos y vencimientos en un solo lugar. Siempre a mano.",
+      "highlight": "un solo lugar"
+    },
+    "reminders": {
+      "title": "Nunca pierdas un vencimiento",
+      "body":  "Te avisamos a los 60, 30 y 7 días antes de que venza cada póliza. Sin sorpresas.",
+      "highlight": "60, 30 y 7 días"
+    },
+    "documents": {
+      "title": "Documentos siempre contigo",
+      "body":  "Sube contratos y recibos en PDF o foto. Acceso seguro desde cualquier dispositivo.",
+      "highlight": "Acceso seguro"
+    },
+    "claims": {
+      "title": "Gestiona siniestros fácilmente",
+      "body":  "Abre y sigue el estado de tus reclamaciones paso a paso. RGPD by design.",
+      "highlight": "RGPD by design"
+    }
+  },
+  "profile_setup": {
+    "title":       "Cuéntanos sobre ti",
+    "subtitle":    "Personalizamos la app según tu perfil.",
+    "name_label":  "Tu nombre",
+    "name_placeholder": "Ana García",
+    "name_error":  "Introduce tu nombre (mínimo 2 caracteres).",
+    "type_label":  "Tipo de perfil",
+    "individual": {
+      "title":    "Individual",
+      "subtitle": "Gestiono mis propios seguros",
+      "perks": ["Pólizas personales", "Recordatorios individuales", "Documentos privados"]
+    },
+    "family": {
+      "title":    "Familia",
+      "subtitle": "Gestiono seguros de mi hogar",
+      "perks": ["Pólizas del hogar", "Hasta 6 miembros", "Recordatorios compartidos"]
+    }
+  },
+  "notifications": {
+    "heading":    "Nunca olvides renovar",
+    "subheading": "Activa las notificaciones y te avisaremos a los {{days}} antes de cada vencimiento.",
+    "days":       "60, 30 y 7 días",
+    "preview_title":"Tu seguro vence en 30 días",
+    "preview_body": "La póliza de Mapfre AUTO-2024-001 vence el 1 ene 2026.",
+    "bullets": ["Sin spam — solo avisos relevantes", "Cancelable en cualquier momento", "Gratis, siempre"],
+    "allow_btn":   "🔔 Activar notificaciones",
+    "skip_btn":    "Ahora no",
+    "granted_title":"¡Notificaciones activadas!",
+    "granted_body": "Te avisaremos antes de que venza cada póliza.",
+    "denied_hint":  "Puedes activarlas después en Ajustes › SeguroSmart › Notificaciones.",
+    "continue":     "Continuar",
+    "requesting":   "Solicitando…"
+  },
+  "first_policy": {
+    "heading":    "Añade tu primera póliza",
+    "subheading": "Solo te llevará 2 minutos. Esto es lo que necesitas:",
+    "steps": {
+      "type":      { "title": "Elige el tipo",  "body": "Auto, hogar, vida, salud… el que necesites." },
+      "insurer":   { "title": "Tu aseguradora", "body": "Introduce el nombre y el número de póliza." },
+      "dates":     { "title": "Fechas",         "body": "Inicio y vencimiento. Calculamos los avisos automáticamente." },
+      "documents": { "title": "Documentos",     "body": "Sube la póliza en PDF o foto. Acceso seguro y privado." }
+    },
+    "cta":  "➕ Añadir primera póliza",
+    "skip": "Lo haré más tarde"
+  },
+  "nav": {
+    "next":    "Siguiente →",
+    "start":   "Empezar →",
+    "finish":  "Continuar →"
+  }
+}

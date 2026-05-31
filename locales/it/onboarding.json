@@ -1,0 +1,37 @@
+{
+  "skip": "Salta", "step_counter": "Passo {{current}} di {{total}}",
+  "slides": {
+    "welcome":   { "title": "Benvenuto su SeguroSmart", "body": "Tutte le tue assicurazioni, documenti e scadenze in un unico posto. Sempre con te.", "highlight": "un unico posto" },
+    "reminders": { "title": "Non perdere mai una scadenza", "body": "Ti avvisiamo a 60, 30 e 7 giorni prima della scadenza di ogni polizza. Nessuna sorpresa.", "highlight": "60, 30 e 7 giorni" },
+    "documents": { "title": "Documenti sempre con te", "body": "Carica contratti e ricevute in PDF o foto. Accesso sicuro da qualsiasi dispositivo.", "highlight": "Accesso sicuro" },
+    "claims":    { "title": "Gestisci i sinistri facilmente", "body": "Apri e segui lo stato dei tuoi sinistri passo dopo passo. GDPR by design.", "highlight": "GDPR by design" }
+  },
+  "profile_setup": {
+    "title": "Parlaci di te", "subtitle": "Personalizziamo l'app in base al tuo profilo.",
+    "name_label": "Il tuo nome", "name_placeholder": "Anna Rossi", "name_error": "Inserisci il tuo nome (min. 2 caratteri).",
+    "type_label": "Tipo di profilo",
+    "individual": { "title": "Individuale", "subtitle": "Gestisco le mie assicurazioni", "perks": ["Polizze personali", "Promemoria individuali", "Documenti privati"] },
+    "family":     { "title": "Famiglia",    "subtitle": "Gestisco le assicurazioni domestiche", "perks": ["Polizze casa", "Fino a 6 membri", "Promemoria condivisi"] }
+  },
+  "notifications": {
+    "heading": "Non dimenticare mai di rinnovare", "subheading": "Attiva le notifiche e ti avviseremo {{days}} prima di ogni rinnovo.",
+    "days": "60, 30 e 7 giorni", "preview_title": "La tua assicurazione scade tra 30 giorni",
+    "preview_body": "La polizza Generali AUTO-2024-001 scade il 1 gen 2026.",
+    "bullets": ["Nessuno spam — solo avvisi pertinenti", "Annullabile in qualsiasi momento", "Sempre gratuito"],
+    "allow_btn": "🔔 Attiva notifiche", "skip_btn": "Non ora",
+    "granted_title": "Notifiche attivate!", "granted_body": "Ti avviseremo prima della scadenza di ogni polizza.",
+    "denied_hint": "Puoi attivarle in seguito in Impostazioni › SeguroSmart › Notifiche.",
+    "continue": "Continua", "requesting": "Richiesta in corso…"
+  },
+  "first_policy": {
+    "heading": "Aggiungi la tua prima polizza", "subheading": "Ci vorranno solo 2 minuti. Ecco cosa ti serve:",
+    "steps": {
+      "type":      { "title": "Scegli il tipo",    "body": "Auto, casa, vita, salute… quello che ti serve." },
+      "insurer":   { "title": "La tua compagnia",  "body": "Inserisci il nome e il numero di polizza." },
+      "dates":     { "title": "Date",              "body": "Inizio e scadenza. Calcoliamo i promemoria automaticamente." },
+      "documents": { "title": "Documenti",         "body": "Carica la polizza in PDF o foto. Accesso sicuro e privato." }
+    },
+    "cta": "➕ Aggiungi prima polizza", "skip": "Lo farò più tardi"
+  },
+  "nav": { "next": "Avanti →", "start": "Inizia →", "finish": "Continua →" }
+}

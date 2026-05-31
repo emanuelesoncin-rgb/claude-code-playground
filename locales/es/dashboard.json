@@ -1,0 +1,57 @@
+{
+  "greeting":       "Hola, {{name}} 👋",
+  "greeting_anon":  "Hola 👋",
+  "metrics": {
+    "active_policies":   "Pólizas activas",
+    "expiring_soon":     "Próx. a vencer",
+    "open_claims":       "Siniestros abiertos",
+    "pending_reminders": "Recordatorios pendientes"
+  },
+  "sections": {
+    "quick_actions":   "Accesos rápidos",
+    "expiring_soon":   "Vencen pronto",
+    "reminders":       "Recordatorios",
+    "open_claims":     "Siniestros abiertos",
+    "see_all":         "Ver todas",
+    "manage":          "Gestionar"
+  },
+  "quick_actions": {
+    "new_policy":   "Nueva póliza",
+    "new_claim":    "Nuevo siniestro",
+    "upload_doc":   "Subir documento",
+    "reminders":    "Recordatorios"
+  },
+  "expiry": {
+    "urgent":        "⚠️ Urgente",
+    "warning":       "Atención",
+    "notice":        "Próximamente",
+    "no_expiring":   "No hay pólizas próximas a vencer"
+  },
+  "empty_state": {
+    "icon":    "🛡️",
+    "title":   "¡Empieza a protegerte!",
+    "body":    "Añade tu primera póliza para tener todos tus seguros organizados en un solo lugar.",
+    "cta":     "Añadir primera póliza"
+  },
+  "reminders": {
+    "screen_title":   "Recordatorios",
+    "info_text":      "🔒 Los recordatorios se envían automáticamente a 60, 30 y 7 días antes del vencimiento de cada póliza. Puedes cancelar cualquiera individualmente.",
+    "days_before":    "{{days}} días antes del vencimiento",
+    "in_days":        "En {{count}} día",
+    "in_days_plural": "En {{count}} días",
+    "today":          "Hoy",
+    "see_policy":     "Ver póliza →",
+    "cancel_title":   "Cancelar recordatorio",
+    "cancel_body":    "¿Seguro que no quieres recibir este aviso de \"{{policy}}\"?",
+    "keep":           "Mantener",
+    "cancel_action":  "Cancelar",
+    "status": {
+      "pending":   "Pendiente",
+      "sent":      "Enviado",
+      "failed":    "Fallido",
+      "cancelled": "Cancelado"
+    },
+    "empty_title": "Sin recordatorios",
+    "empty_body":  "Los recordatorios se crean automáticamente al añadir pólizas activas."
+  }
+}

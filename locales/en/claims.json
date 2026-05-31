@@ -1,0 +1,98 @@
+{
+  "screen": {
+    "title":      "Claims",
+    "new_btn":    "+ New",
+    "filter_all": "All",
+    "empty_title":"No claims",
+    "empty_body": "When you have a claim, it will appear here."
+  },
+  "status": {
+    "draft":        "Draft",
+    "submitted":    "Submitted",
+    "under_review": "Under review",
+    "approved":     "Approved",
+    "rejected":     "Rejected",
+    "closed":       "Closed"
+  },
+  "form": {
+    "policy_label":          "Affected policy *",
+    "policy_placeholder":    "Select a policy…",
+    "date_label":            "Incident date *",
+    "section_description":   "Claim description",
+    "description_label":     "What happened? *",
+    "description_placeholder":"Describe in detail what happened, circumstances, damages…",
+    "section_amount":        "Amount (optional)",
+    "amount_label":          "Claimed amount",
+    "amount_placeholder":    "0.00",
+    "create_btn":            "Open claim",
+    "update_btn":            "Save changes",
+    "fixed_policy_hint":     "Policy set from the policy detail page."
+  },
+  "detail": {
+    "incident_date":   "Incident date",
+    "policy":          "Policy",
+    "claimed_amount":  "Claimed amount",
+    "approved_amount": "Approved amount",
+    "insurer_ref":     "Insurer reference",
+    "resolved_at":     "Resolved on",
+    "description":     "Description",
+    "timeline_title":  "Claim history",
+    "notes_title":     "Resolution notes",
+    "notes_placeholder":"Add notes about the resolution…",
+    "notes_empty":     "No resolution notes.",
+    "notes_edit":      "✏️ Edit",
+    "notes_save":      "Save",
+    "notes_saving":    "Saving…",
+    "documents_title": "Documents ({{count}})",
+    "delete_title":    "Delete claim",
+    "delete_body":     "Are you sure you want to delete this claim? This cannot be undone.",
+    "delete_btn":      "🗑 Delete claim",
+    "change_status":   "Change status →",
+    "current_badge":   "Current"
+  },
+  "status_picker": {
+    "title":   "Change status",
+    "subtitle":"Current status:",
+    "empty":   "No transitions available from this status.",
+    "hints": {
+      "draft_submitted":        "Submit the claim to the insurer",
+      "draft_closed":           "Discard this draft",
+      "submitted_under_review": "The insurer is reviewing the case",
+      "submitted_rejected":     "The insurer has rejected the claim",
+      "submitted_closed":       "Close the claim manually",
+      "under_review_approved":  "The insurer has approved the compensation",
+      "under_review_rejected":  "The insurer has rejected the claim",
+      "under_review_closed":    "Close the claim without resolution",
+      "approved_closed":        "Compensation received, close file",
+      "rejected_closed":        "Archive rejected claim"
+    }
+  },
+  "validation": {
+    "policy_required":   "Select the affected policy.",
+    "date_required":     "Enter the incident date.",
+    "description_short": "Describe the claim (minimum 10 characters).",
+    "invalid_amount":    "Enter a valid amount.",
+    "invalid_transition":"Cannot transition from \"{{from}}\" to \"{{to}}\"."
+  },
+  "router": {
+    "title":                   "Claim assistant",
+    "subtitle":                "Describe what happened and we'll tell you which policy fits best.",
+    "description_label":       "What happened?",
+    "description_placeholder": "E.g.: A pipe burst and water damaged the living room floor…",
+    "analyze_btn":             "✨ Find recommended policy",
+    "analyzing":               "Analyzing…",
+    "no_policies":             "You have no active policies. Create a policy before filing a claim.",
+    "min_chars":               "Describe the claim in a bit more detail (minimum 15 characters).",
+    "recommended_label":       "Recommended policy",
+    "confidence_label":        "Confidence",
+    "confidence_alta":         "High",
+    "confidence_media":        "Medium",
+    "confidence_baja":         "Low",
+    "why_label":               "Why this policy",
+    "steps_label":             "Steps to claim",
+    "use_btn":                 "Use this policy",
+    "error_title":             "Analysis failed",
+    "error_body":              "Could not get a recommendation. Please try again.",
+    "disclaimer":              "AI-generated suggestion. Review your policy terms before filing a claim."
+  }
+}

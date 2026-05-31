@@ -1,0 +1,70 @@
+{
+  "screen":  { "title": "My profile" },
+  "avatar":  { "gdpr_badge": "🔒 GDPR accepted · {{date}}" },
+  "sections": {
+    "personal":      "Personal details",
+    "notifications": "Notifications",
+    "privacy":       "Privacy & data (GDPR)",
+    "language":      "Language"
+  },
+  "fields": {
+    "name":          "Name",
+    "email":         "Email",
+    "phone":         "Phone",
+    "phone_missing": "Not registered",
+    "gdpr":          "GDPR",
+    "gdpr_accepted": "Accepted ✓"
+  },
+  "edit": {
+    "title":             "Edit details",
+    "name_label":        "Full name",
+    "phone_label":       "Phone",
+    "phone_placeholder": "+44 7700 000000",
+    "save":              "Save",
+    "saving":            "Saving…",
+    "cancel":            "Cancel",
+    "edit_btn":          "✏️ Edit details"
+  },
+  "notifications": {
+    "push":      "Push (reminders)",
+    "push_sub":  "Device notifications",
+    "email":     "Email (reminders)",
+    "email_sub": "Renewal alerts by email"
+  },
+  "privacy": {
+    "policy_link":    "Privacy policy →",
+    "terms_link":     "Terms of use →",
+    "manage_link":    "Privacy & data (GDPR) →",
+    "delete_title":   "Delete my account",
+    "delete_body":    "Your account and all your data (policies, claims and documents) will be permanently deleted. This cannot be undone.",
+    "delete_confirm": "Delete permanently"
+  },
+  "privacy_screen": {
+    "title":             "Privacy & data",
+    "consent_on":        "GDPR consent given on {{date}}.",
+    "legal_section":     "Legal documents",
+    "data_section":      "My data",
+    "export_desc":       "Download a copy of all your data (profile, policies, claims and documents) as JSON.",
+    "export_btn":        "Export my data",
+    "export_error":      "Export failed",
+    "export_unavailable":"Sharing is not available on this device.",
+    "danger_section":    "Danger zone",
+    "delete_desc":       "Permanently delete your account and all your data. This cannot be undone.",
+    "delete_btn":        "Delete my account",
+    "deleted_title":     "Account deleted",
+    "deleted_body":      "Your account and all your data have been deleted.",
+    "delete_error":      "Deletion failed",
+    "delete_error_body": "Could not delete the account. Please try again."
+  },
+  "language": {
+    "label":   "App language",
+    "changed": "Language changed to {{lang}}"
+  },
+  "sign_out": {
+    "button": "Sign out",
+    "title":  "Sign out",
+    "body":   "Are you sure you want to sign out?",
+    "confirm":"Sign out"
+  },
+  "version": "SeguroSmart v{{version}}"
+}

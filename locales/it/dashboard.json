@@ -1,0 +1,18 @@
+{
+  "greeting": "Ciao, {{name}} 👋", "greeting_anon": "Ciao 👋",
+  "metrics": { "active_policies": "Polizze attive", "expiring_soon": "In scadenza", "open_claims": "Sinistri aperti", "pending_reminders": "Promemoria in attesa" },
+  "sections": { "quick_actions": "Azioni rapide", "expiring_soon": "In scadenza", "reminders": "Promemoria", "open_claims": "Sinistri aperti", "see_all": "Vedi tutte", "manage": "Gestisci" },
+  "quick_actions": { "new_policy": "Nuova polizza", "new_claim": "Nuovo sinistro", "upload_doc": "Carica documento", "reminders": "Promemoria" },
+  "expiry": { "urgent": "⚠️ Urgente", "warning": "Attenzione", "notice": "In arrivo", "no_expiring": "Nessuna polizza in scadenza" },
+  "empty_state": { "icon": "🛡️", "title": "Inizia a proteggerti!", "body": "Aggiungi la tua prima polizza per tenere tutte le assicurazioni in un unico posto.", "cta": "Aggiungi prima polizza" },
+  "reminders": {
+    "screen_title": "Promemoria",
+    "info_text": "🔒 I promemoria vengono inviati automaticamente a 60, 30 e 7 giorni prima della scadenza di ogni polizza. Puoi annullarne uno singolarmente.",
+    "days_before": "{{days}} giorni prima della scadenza", "in_days": "Tra {{count}} giorno", "in_days_plural": "Tra {{count}} giorni",
+    "today": "Oggi", "see_policy": "Vedi polizza →",
+    "cancel_title": "Annulla promemoria", "cancel_body": "Sei sicuro di non volere questo avviso per \"{{policy}}\"?",
+    "keep": "Mantieni", "cancel_action": "Annulla",
+    "status": { "pending": "In attesa", "sent": "Inviato", "failed": "Fallito", "cancelled": "Annullato" },
+    "empty_title": "Nessun promemoria", "empty_body": "I promemoria vengono creati automaticamente quando aggiungi polizze attive."
+  }
+}

@@ -1,0 +1,58 @@
+# Supabase project config — SeguroSmart MVP
+# https://supabase.com/docs/guides/local-development
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "storage"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 15
+
+[studio]
+enabled = true
+port = 54323
+
+[inbucket]
+enabled = true
+port = 54324
+
+[storage]
+enabled = true
+# Tamaño máximo de upload: 10 MB
+file_size_limit = "10MiB"
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["https://segurosmart.app"]
+jwt_expiry = 3600
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+double_confirm_changes = true
+enable_confirmations = true   # GDPR: confirmación obligatoria
+
+[functions.send-reminders]
+verify_jwt = true
+
+# Análisis IA de pólizas — invocada por el usuario, requiere sesión.
+[functions.analyze-policy]
+verify_jwt = true
+
+# Extracción de campos al alta (pre-rellena el formulario), requiere sesión.
+[functions.extract-policy]
+verify_jwt = true
+
+# Claim Router — recomienda póliza para un siniestro, requiere sesión.
+[functions.route-claim]
+verify_jwt = true
+
+# Eliminación de cuenta (RGPD) — usa service_role internamente, requiere sesión.
+[functions.delete-account]
+verify_jwt = true

@@ -1,0 +1,35 @@
+{
+  "screen": { "title": "Il mio profilo" },
+  "avatar": { "gdpr_badge": "🔒 GDPR accettato · {{date}}" },
+  "sections": { "personal": "Dati personali", "notifications": "Notifiche", "privacy": "Privacy e dati (GDPR)", "language": "Lingua" },
+  "fields": { "name": "Nome", "email": "Email", "phone": "Telefono", "phone_missing": "Non registrato", "gdpr": "GDPR", "gdpr_accepted": "Accettato ✓" },
+  "edit": { "title": "Modifica dati", "name_label": "Nome completo", "phone_label": "Telefono", "phone_placeholder": "+39 320 000 0000", "save": "Salva", "saving": "Salvataggio…", "cancel": "Annulla", "edit_btn": "✏️ Modifica dati" },
+  "notifications": { "push": "Push (promemoria)", "push_sub": "Notifiche sul dispositivo", "email": "Email (promemoria)", "email_sub": "Avvisi di scadenza via email" },
+  "privacy": {
+    "policy_link": "Informativa sulla privacy →", "terms_link": "Termini di utilizzo →",
+    "manage_link": "Privacy e dati (GDPR) →",
+    "delete_title": "Elimina il mio account",
+    "delete_body": "Il tuo account e tutti i tuoi dati (polizze, sinistri e documenti) verranno eliminati definitivamente. L'operazione non può essere annullata.",
+    "delete_confirm": "Elimina definitivamente"
+  },
+  "privacy_screen": {
+    "title": "Privacy e dati",
+    "consent_on": "Consenso GDPR fornito il {{date}}.",
+    "legal_section": "Documenti legali",
+    "data_section": "I miei dati",
+    "export_desc": "Scarica una copia di tutti i tuoi dati (profilo, polizze, sinistri e documenti) in formato JSON.",
+    "export_btn": "Esporta i miei dati",
+    "export_error": "Errore di esportazione",
+    "export_unavailable": "La condivisione non è disponibile su questo dispositivo.",
+    "danger_section": "Zona pericolosa",
+    "delete_desc": "Elimina definitivamente il tuo account e tutti i tuoi dati. L'operazione non può essere annullata.",
+    "delete_btn": "Elimina il mio account",
+    "deleted_title": "Account eliminato",
+    "deleted_body": "Il tuo account e tutti i tuoi dati sono stati eliminati.",
+    "delete_error": "Errore di eliminazione",
+    "delete_error_body": "Impossibile eliminare l'account. Riprova."
+  },
+  "language": { "label": "Lingua dell'app", "changed": "Lingua cambiata in {{lang}}" },
+  "sign_out": { "button": "Esci", "title": "Esci", "body": "Sei sicuro di voler uscire?", "confirm": "Esci" },
+  "version": "SeguroSmart v{{version}}"
+}

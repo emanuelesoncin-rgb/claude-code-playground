@@ -1,0 +1,48 @@
+{
+  "skip": "Skip",
+  "step_counter": "Step {{current}} of {{total}}",
+  "slides": {
+    "welcome":   { "title": "Welcome to SeguroSmart", "body": "All your insurance, documents and renewals in one place. Always with you.", "highlight": "one place" },
+    "reminders": { "title": "Never miss a renewal", "body": "We'll alert you at 60, 30 and 7 days before each policy expires. No surprises.", "highlight": "60, 30 and 7 days" },
+    "documents": { "title": "Documents always with you", "body": "Upload contracts and receipts as PDF or photo. Secure access from any device.", "highlight": "Secure access" },
+    "claims":    { "title": "Manage claims easily", "body": "Open and track your claims step by step. GDPR by design.", "highlight": "GDPR by design" }
+  },
+  "profile_setup": {
+    "title":            "Tell us about yourself",
+    "subtitle":         "We'll personalise the app for your profile.",
+    "name_label":       "Your name",
+    "name_placeholder": "Anna Smith",
+    "name_error":       "Enter your name (min. 2 characters).",
+    "type_label":       "Profile type",
+    "individual": { "title": "Individual", "subtitle": "I manage my own insurance", "perks": ["Personal policies", "Individual reminders", "Private documents"] },
+    "family":     { "title": "Family",     "subtitle": "I manage household insurance", "perks": ["Home policies", "Up to 6 members", "Shared reminders"] }
+  },
+  "notifications": {
+    "heading":       "Never forget to renew",
+    "subheading":    "Enable notifications and we'll alert you {{days}} before each renewal.",
+    "days":          "60, 30 and 7 days",
+    "preview_title": "Your insurance expires in 30 days",
+    "preview_body":  "The Aviva policy AUTO-2024-001 expires on 1 Jan 2026.",
+    "bullets":       ["No spam — only relevant alerts", "Cancel anytime", "Always free"],
+    "allow_btn":     "🔔 Enable notifications",
+    "skip_btn":      "Not now",
+    "granted_title": "Notifications enabled!",
+    "granted_body":  "We'll alert you before each policy expires.",
+    "denied_hint":   "You can enable them later in Settings › SeguroSmart › Notifications.",
+    "continue":      "Continue",
+    "requesting":    "Requesting…"
+  },
+  "first_policy": {
+    "heading":    "Add your first policy",
+    "subheading": "It only takes 2 minutes. Here's what you need:",
+    "steps": {
+      "type":      { "title": "Choose the type",   "body": "Car, home, life, health… whatever you need." },
+      "insurer":   { "title": "Your insurer",       "body": "Enter the name and policy number." },
+      "dates":     { "title": "Dates",              "body": "Start and expiry. We calculate the reminders automatically." },
+      "documents": { "title": "Documents",          "body": "Upload the policy as PDF or photo. Secure, private access." }
+    },
+    "cta":  "➕ Add first policy",
+    "skip": "I'll do it later"
+  },
+  "nav": { "next": "Next →", "start": "Get started →", "finish": "Continue →" }
+}

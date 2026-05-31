@@ -1,0 +1,110 @@
+{
+  "screen": {
+    "title":      "Le mie polizze",
+    "new_btn":    "+ Nuova",
+    "empty_title":"Nessuna polizza",
+    "empty_body": "Aggiungi la tua prima polizza per iniziare.",
+    "filter_all": "Tutte"
+  },
+  "types": {
+    "auto":   "Auto",
+    "home":   "Casa",
+    "life":   "Vita",
+    "health": "Salute",
+    "travel": "Viaggio",
+    "other":  "Altro"
+  },
+  "status": {
+    "active":    "Attiva",
+    "expired":   "Scaduta",
+    "cancelled": "Annullata",
+    "pending":   "In attesa"
+  },
+  "form": {
+    "type_label":          "Tipo di assicurazione *",
+    "status_label":        "Stato",
+    "section_policy":      "Dati della polizza",
+    "insurer":             "Compagnia assicurativa *",
+    "insurer_placeholder": "Generali, Allianz, UnipolSai…",
+    "policy_number":       "Numero di polizza *",
+    "policy_placeholder":  "AUTO-2024-001234",
+    "section_validity":    "Validità",
+    "start_date":          "Data di inizio *",
+    "end_date":            "Data di scadenza *",
+    "section_amounts":     "Importi (opzionale)",
+    "premium":             "Premio annuale",
+    "premium_placeholder": "450.00",
+    "coverage":            "Capitale assicurato",
+    "coverage_placeholder":"300000.00",
+    "currency_label":      "Valuta",
+    "section_notes":       "Note (opzionale)",
+    "notes":               "Osservazioni",
+    "notes_placeholder":   "Agente, telefono assistenza, condizioni speciali…",
+    "save_btn":            "Salva polizza",
+    "create_btn":          "Crea polizza",
+    "update_btn":          "Salva modifiche",
+    "cancel_btn":          "Annulla"
+  },
+  "detail": {
+    "type":          "Tipo",
+    "start_date":    "Inizio",
+    "end_date":      "Scadenza",
+    "days_left":     "Giorni rimasti",
+    "premium":       "Premio annuale",
+    "coverage":      "Copertura",
+    "notes":         "Note",
+    "documents":     "Documenti ({{count}})",
+    "edit_btn":      "✏️ Modifica",
+    "claim_btn":     "📝 Sinistro",
+    "delete_btn":    "🗑 Elimina",
+    "alert_expired": "⚠️ Questa polizza è scaduta.",
+    "alert_expiring":"⏰ Scade tra {{days}} giorni ({{date}})",
+    "view_docs":     "Vedi documenti"
+  },
+  "delete": {
+    "title": "Elimina polizza",
+    "body":  "Verranno eliminati anche tutti i documenti. Continuare?"
+  },
+  "validation": {
+    "type_required":    "Seleziona il tipo di assicurazione.",
+    "insurer_required": "Il nome della compagnia è obbligatorio.",
+    "number_required":  "Il numero di polizza è obbligatorio.",
+    "start_required":   "La data di inizio è obbligatoria.",
+    "end_required":     "La data di scadenza è obbligatoria.",
+    "end_before_start": "La scadenza deve essere successiva alla data di inizio."
+  },
+  "documents": {
+    "section_label":    "Tipo di documento",
+    "attach_btn":       "Allega documento",
+    "uploading":        "Caricamento…",
+    "type_contract":    "Polizza / Contratto",
+    "type_receipt":     "Ricevuta / Fattura",
+    "type_certificate": "Certificato",
+    "type_claim":       "Modulo sinistro",
+    "type_id":          "Documento d'identità",
+    "type_other":       "Altro",
+    "open":             "Apri",
+    "upload_error":     "Impossibile caricare il documento. Riprova.",
+    "delete_confirm":   "Sei sicuro di voler eliminare \"{{name}}\"? Non sarà possibile annullare l'operazione.",
+    "delete_title":     "Elimina documento"
+  },
+  "analysis": {
+    "cta_title":         "Analisi intelligente",
+    "cta_body":          "Estrai coperture, esclusioni, limiti e scadenza dal documento della tua polizza con l'IA.",
+    "analyze_btn":       "✨ Analizza polizza",
+    "analyzing":         "Analisi in corso…",
+    "no_document_hint":  "Allega il PDF o una foto della polizza per attivarlo.",
+    "no_document_title": "Nessun documento",
+    "no_document_body":  "Carica prima il PDF o una foto della tua polizza per poterla analizzare.",
+    "error_title":       "Errore nell'analisi",
+    "error_body":        "Impossibile analizzare la polizza. Riprova.",
+    "card_label":        "✨ Analisi IA",
+    "reanalyze":         "Rianalizza",
+    "due_date":          "Scadenza rilevata",
+    "coverages":         "Coperture ({{count}})",
+    "exclusions":        "Esclusioni ({{count}})",
+    "limits":            "Limiti e franchigie",
+    "analyzed_on":       "Analizzato il {{date}} · {{model}}",
+    "disclaimer":        "Riepilogo generato dall'IA. Consulta sempre il documento originale in caso di dubbi."
+  }
+}

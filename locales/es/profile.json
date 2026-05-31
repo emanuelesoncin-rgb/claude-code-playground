@@ -1,0 +1,74 @@
+{
+  "screen": {
+    "title": "Mi perfil"
+  },
+  "avatar": {
+    "gdpr_badge": "🔒 RGPD aceptado · {{date}}"
+  },
+  "sections": {
+    "personal":      "Datos personales",
+    "notifications": "Notificaciones",
+    "privacy":       "Privacidad y datos (RGPD)",
+    "language":      "Idioma"
+  },
+  "fields": {
+    "name":   "Nombre",
+    "email":  "Email",
+    "phone":  "Teléfono",
+    "phone_missing": "No registrado",
+    "gdpr":   "RGPD",
+    "gdpr_accepted": "Consentido ✓"
+  },
+  "edit": {
+    "title":             "Editar datos",
+    "name_label":        "Nombre completo",
+    "phone_label":       "Teléfono",
+    "phone_placeholder": "+34 600 000 000",
+    "save":              "Guardar",
+    "saving":            "Guardando…",
+    "cancel":            "Cancelar",
+    "edit_btn":          "✏️ Editar datos"
+  },
+  "notifications": {
+    "push":        "Push (recordatorios)",
+    "push_sub":    "Notificaciones en el dispositivo",
+    "email":       "Email (recordatorios)",
+    "email_sub":   "Avisos de vencimiento por email"
+  },
+  "privacy": {
+    "policy_link":    "Política de privacidad →",
+    "terms_link":     "Términos de uso →",
+    "manage_link":    "Privacidad y datos (RGPD) →",
+    "delete_title":   "Eliminar mi cuenta",
+    "delete_body":    "Se eliminarán de forma permanente tu cuenta y todos tus datos (pólizas, siniestros y documentos). Esta acción no se puede deshacer.",
+    "delete_confirm": "Eliminar definitivamente"
+  },
+  "privacy_screen": {
+    "title":             "Privacidad y datos",
+    "consent_on":        "Consentimiento RGPD aceptado el {{date}}.",
+    "legal_section":     "Documentos legales",
+    "data_section":      "Mis datos",
+    "export_desc":       "Descarga una copia de todos tus datos (perfil, pólizas, siniestros y documentos) en formato JSON.",
+    "export_btn":        "Exportar mis datos",
+    "export_error":      "Error al exportar",
+    "export_unavailable":"Compartir no está disponible en este dispositivo.",
+    "danger_section":    "Zona de peligro",
+    "delete_desc":       "Elimina permanentemente tu cuenta y todos tus datos. Esta acción no se puede deshacer.",
+    "delete_btn":        "Eliminar mi cuenta",
+    "deleted_title":     "Cuenta eliminada",
+    "deleted_body":      "Tu cuenta y todos tus datos han sido eliminados.",
+    "delete_error":      "Error al eliminar",
+    "delete_error_body": "No se pudo eliminar la cuenta. Inténtalo de nuevo."
+  },
+  "language": {
+    "label":   "Idioma de la app",
+    "changed": "Idioma cambiado a {{lang}}"
+  },
+  "sign_out": {
+    "button": "Cerrar sesión",
+    "title":  "Cerrar sesión",
+    "body":   "¿Seguro que quieres salir?",
+    "confirm":"Salir"
+  },
+  "version": "SeguroSmart v{{version}}"
+}

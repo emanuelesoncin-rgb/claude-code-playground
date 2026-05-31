@@ -1,0 +1,57 @@
+{
+  "greeting":      "Hi, {{name}} 👋",
+  "greeting_anon": "Hello 👋",
+  "metrics": {
+    "active_policies":   "Active policies",
+    "expiring_soon":     "Expiring soon",
+    "open_claims":       "Open claims",
+    "pending_reminders": "Pending reminders"
+  },
+  "sections": {
+    "quick_actions": "Quick actions",
+    "expiring_soon": "Expiring soon",
+    "reminders":     "Reminders",
+    "open_claims":   "Open claims",
+    "see_all":       "See all",
+    "manage":        "Manage"
+  },
+  "quick_actions": {
+    "new_policy":  "New policy",
+    "new_claim":   "New claim",
+    "upload_doc":  "Upload document",
+    "reminders":   "Reminders"
+  },
+  "expiry": {
+    "urgent":      "⚠️ Urgent",
+    "warning":     "Attention",
+    "notice":      "Coming up",
+    "no_expiring": "No policies expiring soon"
+  },
+  "empty_state": {
+    "icon":  "🛡️",
+    "title": "Start protecting yourself!",
+    "body":  "Add your first policy to keep all your insurance in one place.",
+    "cta":   "Add first policy"
+  },
+  "reminders": {
+    "screen_title":    "Reminders",
+    "info_text":       "🔒 Reminders are sent automatically at 60, 30 and 7 days before each policy expires. You can cancel any of them individually.",
+    "days_before":     "{{days}} days before expiry",
+    "in_days":         "In {{count}} day",
+    "in_days_plural":  "In {{count}} days",
+    "today":           "Today",
+    "see_policy":      "View policy →",
+    "cancel_title":    "Cancel reminder",
+    "cancel_body":     "Are you sure you don't want this reminder for \"{{policy}}\"?",
+    "keep":            "Keep",
+    "cancel_action":   "Cancel",
+    "status": {
+      "pending":   "Pending",
+      "sent":      "Sent",
+      "failed":    "Failed",
+      "cancelled": "Cancelled"
+    },
+    "empty_title": "No reminders",
+    "empty_body":  "Reminders are created automatically when you add active policies."
+  }
+}

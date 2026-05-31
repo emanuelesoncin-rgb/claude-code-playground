@@ -1,0 +1,98 @@
+{
+  "screen": {
+    "title":      "Siniestros",
+    "new_btn":    "+ Nuevo",
+    "filter_all": "Todos",
+    "empty_title":"Sin siniestros",
+    "empty_body": "Cuando tengas algún siniestro, aparecerá aquí."
+  },
+  "status": {
+    "draft":        "Borrador",
+    "submitted":    "Enviado",
+    "under_review": "En revisión",
+    "approved":     "Aprobado",
+    "rejected":     "Rechazado",
+    "closed":       "Cerrado"
+  },
+  "form": {
+    "policy_label":         "Póliza afectada *",
+    "policy_placeholder":   "Selecciona la póliza…",
+    "date_label":           "Fecha del incidente *",
+    "section_description":  "Descripción del siniestro",
+    "description_label":    "¿Qué ocurrió? *",
+    "description_placeholder":"Describe con detalle qué sucedió, circunstancias, daños…",
+    "section_amount":       "Importe (opcional)",
+    "amount_label":         "Importe reclamado",
+    "amount_placeholder":   "0.00",
+    "create_btn":           "Abrir siniestro",
+    "update_btn":           "Guardar cambios",
+    "fixed_policy_hint":    "Póliza fijada desde el detalle de la póliza."
+  },
+  "detail": {
+    "incident_date":    "Fecha del incidente",
+    "policy":           "Póliza",
+    "claimed_amount":   "Importe reclamado",
+    "approved_amount":  "Importe aprobado",
+    "insurer_ref":      "Ref. aseguradora",
+    "resolved_at":      "Resuelto el",
+    "description":      "Descripción",
+    "timeline_title":   "Historial del siniestro",
+    "notes_title":      "Notas de resolución",
+    "notes_placeholder":"Añade notas sobre la resolución…",
+    "notes_empty":      "Sin notas de resolución.",
+    "notes_edit":       "✏️ Editar",
+    "notes_save":       "Guardar",
+    "notes_saving":     "Guardando…",
+    "documents_title":  "Documentos ({{count}})",
+    "delete_title":     "Eliminar siniestro",
+    "delete_body":      "¿Seguro que quieres eliminar este siniestro? Esta acción no se puede deshacer.",
+    "delete_btn":       "🗑 Eliminar siniestro",
+    "change_status":    "Cambiar estado →",
+    "current_badge":    "Actual"
+  },
+  "status_picker": {
+    "title":    "Cambiar estado",
+    "subtitle": "Estado actual:",
+    "empty":    "No hay transiciones disponibles desde este estado.",
+    "hints": {
+      "draft_submitted":        "Envía el siniestro a la aseguradora",
+      "draft_closed":           "Descarta este borrador",
+      "submitted_under_review": "La aseguradora está revisando el caso",
+      "submitted_rejected":     "La aseguradora ha rechazado la reclamación",
+      "submitted_closed":       "Cierra el siniestro manualmente",
+      "under_review_approved":  "La aseguradora ha aprobado la indemnización",
+      "under_review_rejected":  "La aseguradora ha rechazado la reclamación",
+      "under_review_closed":    "Cierra el siniestro sin resolución",
+      "approved_closed":        "Indemnización recibida, cerrar expediente",
+      "rejected_closed":        "Archivar siniestro rechazado"
+    }
+  },
+  "validation": {
+    "policy_required":      "Selecciona la póliza afectada.",
+    "date_required":        "Indica la fecha del incidente.",
+    "description_short":    "Describe el siniestro (mínimo 10 caracteres).",
+    "invalid_amount":       "Introduce un importe válido.",
+    "invalid_transition":   "No se puede pasar de \"{{from}}\" a \"{{to}}\"."
+  },
+  "router": {
+    "title":                   "Asistente de siniestros",
+    "subtitle":                "Describe qué ha pasado y te diremos qué póliza encaja mejor.",
+    "description_label":       "¿Qué ha ocurrido?",
+    "description_placeholder": "Ej.: Se ha roto una tubería y el agua ha dañado el parqué del salón…",
+    "analyze_btn":             "✨ Buscar póliza recomendada",
+    "analyzing":               "Analizando…",
+    "no_policies":             "No tienes pólizas activas. Crea una póliza antes de registrar un siniestro.",
+    "min_chars":               "Describe el siniestro con un poco más de detalle (mínimo 15 caracteres).",
+    "recommended_label":       "Póliza recomendada",
+    "confidence_label":        "Confianza",
+    "confidence_alta":         "Alta",
+    "confidence_media":        "Media",
+    "confidence_baja":         "Baja",
+    "why_label":               "Por qué esta póliza",
+    "steps_label":             "Pasos para reclamar",
+    "use_btn":                 "Usar esta póliza",
+    "error_title":             "No se pudo analizar",
+    "error_body":              "No se pudo obtener una recomendación. Inténtalo de nuevo.",
+    "disclaimer":              "Sugerencia generada por IA. Revisa las condiciones de tu póliza antes de reclamar."
+  }
+}

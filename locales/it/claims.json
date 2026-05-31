@@ -1,0 +1,62 @@
+{
+  "screen": { "title": "Sinistri", "new_btn": "+ Nuovo", "filter_all": "Tutti", "empty_title": "Nessun sinistro", "empty_body": "Quando avrai un sinistro, apparirà qui." },
+  "status": { "draft": "Bozza", "submitted": "Inviato", "under_review": "In esame", "approved": "Approvato", "rejected": "Rifiutato", "closed": "Chiuso" },
+  "form": {
+    "policy_label": "Polizza interessata *", "policy_placeholder": "Seleziona una polizza…",
+    "date_label": "Data del sinistro *", "section_description": "Descrizione del sinistro",
+    "description_label": "Cosa è successo? *", "description_placeholder": "Descrivi in dettaglio cosa è accaduto, circostanze, danni…",
+    "section_amount": "Importo (opzionale)", "amount_label": "Importo richiesto", "amount_placeholder": "0.00",
+    "create_btn": "Apri sinistro", "update_btn": "Salva modifiche", "fixed_policy_hint": "Polizza impostata dal dettaglio polizza."
+  },
+  "detail": {
+    "incident_date": "Data sinistro", "policy": "Polizza", "claimed_amount": "Importo richiesto",
+    "approved_amount": "Importo approvato", "insurer_ref": "Riferimento compagnia", "resolved_at": "Risolto il",
+    "description": "Descrizione", "timeline_title": "Storico sinistro", "notes_title": "Note di risoluzione",
+    "notes_placeholder": "Aggiungi note sulla risoluzione…", "notes_empty": "Nessuna nota di risoluzione.",
+    "notes_edit": "✏️ Modifica", "notes_save": "Salva", "notes_saving": "Salvataggio…",
+    "documents_title": "Documenti ({{count}})", "delete_title": "Elimina sinistro",
+    "delete_body": "Sei sicuro di voler eliminare questo sinistro? L'operazione non può essere annullata.",
+    "delete_btn": "🗑 Elimina sinistro", "change_status": "Cambia stato →", "current_badge": "Attuale"
+  },
+  "status_picker": {
+    "title": "Cambia stato", "subtitle": "Stato attuale:", "empty": "Nessuna transizione disponibile da questo stato.",
+    "hints": {
+      "draft_submitted": "Invia il sinistro alla compagnia",
+      "draft_closed": "Scarta questa bozza",
+      "submitted_under_review": "La compagnia sta esaminando il caso",
+      "submitted_rejected": "La compagnia ha rifiutato il sinistro",
+      "submitted_closed": "Chiudi il sinistro manualmente",
+      "under_review_approved": "La compagnia ha approvato il risarcimento",
+      "under_review_rejected": "La compagnia ha rifiutato il sinistro",
+      "under_review_closed": "Chiudi senza risoluzione",
+      "approved_closed": "Risarcimento ricevuto, chiudi pratica",
+      "rejected_closed": "Archivia sinistro rifiutato"
+    }
+  },
+  "validation": {
+    "policy_required": "Seleziona la polizza interessata.", "date_required": "Indica la data del sinistro.",
+    "description_short": "Descrivi il sinistro (minimo 10 caratteri).", "invalid_amount": "Inserisci un importo valido.",
+    "invalid_transition": "Impossibile passare da \"{{from}}\" a \"{{to}}\"."
+  },
+  "router": {
+    "title": "Assistente sinistri",
+    "subtitle": "Descrivi cosa è successo e ti diremo quale polizza è più adatta.",
+    "description_label": "Cosa è successo?",
+    "description_placeholder": "Es.: Una tubatura si è rotta e l'acqua ha danneggiato il parquet del salotto…",
+    "analyze_btn": "✨ Trova la polizza consigliata",
+    "analyzing": "Analisi in corso…",
+    "no_policies": "Non hai polizze attive. Crea una polizza prima di registrare un sinistro.",
+    "min_chars": "Descrivi il sinistro con un po' più di dettaglio (minimo 15 caratteri).",
+    "recommended_label": "Polizza consigliata",
+    "confidence_label": "Affidabilità",
+    "confidence_alta": "Alta",
+    "confidence_media": "Media",
+    "confidence_baja": "Bassa",
+    "why_label": "Perché questa polizza",
+    "steps_label": "Passi per il reclamo",
+    "use_btn": "Usa questa polizza",
+    "error_title": "Analisi non riuscita",
+    "error_body": "Impossibile ottenere una raccomandazione. Riprova.",
+    "disclaimer": "Suggerimento generato dall'IA. Controlla le condizioni della tua polizza prima di presentare un reclamo."
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "screen": {
+    "title":      "My policies",
+    "new_btn":    "+ New",
+    "empty_title":"No policies",
+    "empty_body": "Add your first policy to get started.",
+    "filter_all": "All"
+  },
+  "types": {
+    "auto":   "Car",
+    "home":   "Home",
+    "life":   "Life",
+    "health": "Health",
+    "travel": "Travel",
+    "other":  "Other"
+  },
+  "status": {
+    "active":    "Active",
+    "expired":   "Expired",
+    "cancelled": "Cancelled",
+    "pending":   "Pending"
+  },
+  "form": {
+    "type_label":          "Policy type *",
+    "status_label":        "Status",
+    "section_policy":      "Policy details",
+    "insurer":             "Insurer *",
+    "insurer_placeholder": "Aviva, AXA, Allianz…",
+    "policy_number":       "Policy number *",
+    "policy_placeholder":  "AUTO-2024-001234",
+    "section_validity":    "Coverage period",
+    "start_date":          "Start date *",
+    "end_date":            "Expiry date *",
+    "section_amounts":     "Amounts (optional)",
+    "premium":             "Annual premium",
+    "premium_placeholder": "450.00",
+    "coverage":            "Sum insured",
+    "coverage_placeholder":"300000.00",
+    "currency_label":      "Currency",
+    "section_notes":       "Notes (optional)",
+    "notes":               "Observations",
+    "notes_placeholder":   "Agent, support phone, special conditions…",
+    "save_btn":            "Save policy",
+    "create_btn":          "Create policy",
+    "update_btn":          "Save changes",
+    "cancel_btn":          "Cancel"
+  },
+  "detail": {
+    "type":          "Type",
+    "start_date":    "Start",
+    "end_date":      "Expiry",
+    "days_left":     "Days remaining",
+    "premium":       "Annual premium",
+    "coverage":      "Coverage",
+    "notes":         "Notes",
+    "documents":     "Documents ({{count}})",
+    "edit_btn":      "✏️ Edit",
+    "claim_btn":     "📝 Claim",
+    "delete_btn":    "🗑 Delete",
+    "alert_expired": "⚠️ This policy has expired.",
+    "alert_expiring":"⏰ Expires in {{days}} days ({{date}})",
+    "view_docs":     "View documents"
+  },
+  "delete": {
+    "title": "Delete policy",
+    "body":  "All documents will also be deleted. Continue?"
+  },
+  "validation": {
+    "type_required":    "Select the policy type.",
+    "insurer_required": "Insurer name is required.",
+    "number_required":  "Policy number is required.",
+    "start_required":   "Start date is required.",
+    "end_required":     "Expiry date is required.",
+    "end_before_start": "Expiry must be after the start date."
+  },
+  "documents": {
+    "section_label":    "Document type",
+    "attach_btn":       "Attach document",
+    "uploading":        "Uploading…",
+    "type_contract":    "Policy / Contract",
+    "type_receipt":     "Receipt / Invoice",
+    "type_certificate": "Certificate",
+    "type_claim":       "Claim form",
+    "type_id":          "ID document",
+    "type_other":       "Other",
+    "open":             "Open",
+    "upload_error":     "Could not upload document. Please try again.",
+    "delete_confirm":   "Are you sure you want to delete \"{{name}}\"? This cannot be undone.",
+    "delete_title":     "Delete document"
+  },
+  "analysis": {
+    "cta_title":         "Smart analysis",
+    "cta_body":          "Extract coverages, exclusions, limits and expiry from your policy document with AI.",
+    "analyze_btn":       "✨ Analyze policy",
+    "analyzing":         "Analyzing…",
+    "no_document_hint":  "Attach the PDF or a photo of the policy to enable it.",
+    "no_document_title": "No document",
+    "no_document_body":  "Upload the PDF or a photo of your policy first so it can be analyzed.",
+    "error_title":       "Analysis failed",
+    "error_body":        "Could not analyze the policy. Please try again.",
+    "card_label":        "✨ AI analysis",
+    "reanalyze":         "Re-analyze",
+    "due_date":          "Detected expiry",
+    "coverages":         "Coverages ({{count}})",
+    "exclusions":        "Exclusions ({{count}})",
+    "limits":            "Limits and deductibles",
+    "analyzed_on":       "Analyzed on {{date}} · {{model}}",
+    "disclaimer":        "AI-generated summary. Always check the original document if in doubt."
+  }
+}

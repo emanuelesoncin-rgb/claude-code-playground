@@ -1,0 +1,110 @@
+{
+  "screen": {
+    "title":     "Mis pólizas",
+    "new_btn":   "+ Nueva",
+    "empty_title":"Sin pólizas",
+    "empty_body": "Añade tu primera póliza para empezar.",
+    "filter_all": "Todas"
+  },
+  "types": {
+    "auto":    "Automóvil",
+    "home":    "Hogar",
+    "life":    "Vida",
+    "health":  "Salud",
+    "travel":  "Viaje",
+    "other":   "Otro"
+  },
+  "status": {
+    "active":    "Activa",
+    "expired":   "Vencida",
+    "cancelled": "Cancelada",
+    "pending":   "Pendiente"
+  },
+  "form": {
+    "type_label":        "Tipo de seguro *",
+    "status_label":      "Estado",
+    "section_policy":    "Datos de la póliza",
+    "insurer":           "Aseguradora *",
+    "insurer_placeholder":"Mapfre, Axa, Generali…",
+    "policy_number":     "Número de póliza *",
+    "policy_placeholder":"AUTO-2024-001234",
+    "section_validity":  "Vigencia",
+    "start_date":        "Fecha de inicio *",
+    "end_date":          "Fecha de vencimiento *",
+    "section_amounts":   "Importes (opcional)",
+    "premium":           "Prima anual",
+    "premium_placeholder":"450.00",
+    "coverage":          "Capital asegurado",
+    "coverage_placeholder":"300000.00",
+    "currency_label":    "Moneda",
+    "section_notes":     "Notas (opcional)",
+    "notes":             "Observaciones",
+    "notes_placeholder": "Agente, teléfono de atención, condiciones especiales…",
+    "save_btn":          "Guardar póliza",
+    "create_btn":        "Crear póliza",
+    "update_btn":        "Guardar cambios",
+    "cancel_btn":        "Cancelar"
+  },
+  "detail": {
+    "type":          "Tipo",
+    "start_date":    "Inicio",
+    "end_date":      "Vencimiento",
+    "days_left":     "Días restantes",
+    "premium":       "Prima anual",
+    "coverage":      "Cobertura",
+    "notes":         "Notas",
+    "documents":     "Documentos ({{count}})",
+    "edit_btn":      "✏️ Editar",
+    "claim_btn":     "📝 Siniestro",
+    "delete_btn":    "🗑 Eliminar",
+    "alert_expired": "⚠️ Esta póliza ha vencido.",
+    "alert_expiring":"⏰ Vence en {{days}} días ({{date}})",
+    "view_docs":     "Ver documentos"
+  },
+  "delete": {
+    "title": "Eliminar póliza",
+    "body":  "Se eliminarán también todos sus documentos. ¿Continuar?"
+  },
+  "validation": {
+    "type_required":     "Selecciona el tipo de seguro.",
+    "insurer_required":  "Nombre de aseguradora obligatorio.",
+    "number_required":   "Número de póliza obligatorio.",
+    "start_required":    "Fecha de inicio obligatoria.",
+    "end_required":      "Fecha de vencimiento obligatoria.",
+    "end_before_start":  "El vencimiento debe ser posterior al inicio."
+  },
+  "documents": {
+    "section_label":   "Tipo de documento",
+    "attach_btn":      "Adjuntar documento",
+    "uploading":       "Subiendo…",
+    "type_contract":   "Póliza / Contrato",
+    "type_receipt":    "Recibo / Factura",
+    "type_certificate":"Certificado",
+    "type_claim":      "Formulario siniestro",
+    "type_id":         "Documento de identidad",
+    "type_other":      "Otro",
+    "open":            "Abrir",
+    "upload_error":    "No se pudo subir el documento. Inténtalo de nuevo.",
+    "delete_confirm":  "¿Seguro que quieres eliminar \"{{name}}\"? Esta acción no se puede deshacer.",
+    "delete_title":    "Eliminar documento"
+  },
+  "analysis": {
+    "cta_title":         "Análisis inteligente",
+    "cta_body":          "Extrae coberturas, exclusiones, límites y vencimiento del documento de tu póliza con IA.",
+    "analyze_btn":       "✨ Analizar póliza",
+    "analyzing":         "Analizando…",
+    "no_document_hint":  "Adjunta el PDF o una foto de la póliza para activarlo.",
+    "no_document_title": "Sin documento",
+    "no_document_body":  "Sube primero el PDF o una foto de tu póliza para poder analizarla.",
+    "error_title":       "Error al analizar",
+    "error_body":        "No se pudo analizar la póliza. Inténtalo de nuevo.",
+    "card_label":        "✨ Análisis IA",
+    "reanalyze":         "Reanalizar",
+    "due_date":          "Vencimiento detectado",
+    "coverages":         "Coberturas ({{count}})",
+    "exclusions":        "Exclusiones ({{count}})",
+    "limits":            "Límites y franquicias",
+    "analyzed_on":       "Analizado el {{date}} · {{model}}",
+    "disclaimer":        "Resumen generado por IA. Consulta siempre el documento original ante cualquier duda."
+  }
+}

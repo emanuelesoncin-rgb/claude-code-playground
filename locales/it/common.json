@@ -1,0 +1,51 @@
+{
+  "app_name": "SeguroSmart",
+  "actions": {
+    "save":       "Salva",
+    "cancel":     "Annulla",
+    "delete":     "Elimina",
+    "edit":       "Modifica",
+    "back":       "Indietro",
+    "next":       "Avanti",
+    "continue":   "Continua",
+    "skip":       "Salta",
+    "close":      "Chiudi",
+    "confirm":    "Conferma",
+    "retry":      "Riprova",
+    "open":       "Apri",
+    "add":        "Aggiungi",
+    "upload":     "Carica",
+    "send":       "Invia",
+    "loading":    "Caricamento…",
+    "saving":     "Salvataggio…",
+    "uploading":  "Caricamento…"
+  },
+  "errors": {
+    "generic":        "Si è verificato un errore. Riprova.",
+    "network":        "Nessuna connessione. Controlla Internet.",
+    "not_found":      "Non trovato.",
+    "unauthorized":   "Non hai il permesso per questa azione.",
+    "required_field": "Questo campo è obbligatorio.",
+    "invalid_email":  "Inserisci un'email valida.",
+    "invalid_number": "Inserisci un numero valido."
+  },
+  "status": {
+    "active":    "Attiva",
+    "expired":   "Scaduta",
+    "cancelled": "Annullata",
+    "pending":   "In attesa"
+  },
+  "currency": { "eur": "EUR", "usd": "USD", "gbp": "GBP" },
+  "date": {
+    "today":          "Oggi",
+    "days_left":      "{{count}} giorno",
+    "days_left_plural":"{{count}} giorni",
+    "expires_in":     "Scade tra {{count}} giorni",
+    "expired_today":  "Scade oggi",
+    "already_expired":"Scaduta"
+  },
+  "empty": { "no_data": "Nessun dato", "no_results": "Nessun risultato" },
+  "confirm_delete_title": "Elimina",
+  "confirm_delete_body":  "Sei sicuro di voler eliminare questo elemento? L'operazione non può essere annullata.",
+  "pull_to_refresh": "Trascina per aggiornare"
+}
